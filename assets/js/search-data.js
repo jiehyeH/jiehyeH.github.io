@@ -72,9 +72,15 @@ ninja.data = [{
           section: "News",},{id: "news-dissertation-talk-at-the-247th-aas-meeting-az-usa",
           title: 'Dissertation talk at the 247th AAS Meeting, AZ, USA',
           description: "",
+          section: "News",},{id: "news-ph-d-dissertation-defense-passed-notre-dame-in-usa",
+          title: 'Ph.D. Dissertation Defense, Passed! 🎓🎉, Notre Dame, IN, USA',
+          description: "",
+          section: "News",},{id: "news-poster-at-the-open-skai-institute-conference-il-usa",
+          title: 'Poster at the Open SkAI Institute Conference, IL, USA',
+          description: "",
           section: "News",},{id: "projects-nearby-galaxies",
           title: 'Nearby Galaxies',
-          description: "dwarf galaxies around us and the neighboring Andromeda galaxy",
+          description: "the dwarf galaxies around us and our spiral neighbor, the Andromeda galaxy",
           section: "Projects",handler: () => {
               window.location.href = "/projects/projects_dw_m31/";
             },},{id: "projects-milky-way",
