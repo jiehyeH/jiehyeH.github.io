@@ -10,7 +10,7 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info: >
     <i class="fab fa-wpforms"></i>
-    <a href="assets/pdf/CV_2026_JihyeHong.pdf" target="_blank" title="Resume/CV">CV</a>
+    <a href="/assets/pdf/CV_2026_JihyeHong.pdf" target="_blank" title="Resume/CV">CV</a>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 
